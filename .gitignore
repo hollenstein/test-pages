@@ -1,0 +1,6 @@
+# Zensical build output
+site/
+
+# Python virtual environment
+.venv/
+__pycache__/
