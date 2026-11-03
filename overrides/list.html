@@ -1,0 +1,20 @@
+{#-
+  Subpage made of year rows: the page's Markdown, followed by the rows in the
+  `groups` front matter. A group's `label` is optional.
+-#}
+{% extends "main.html" %}
+
+{% block content %}
+  {% import "partials/rows.html" as rows with context %}
+  {{ page.content }}
+  {% for group in page.meta.groups %}
+    {% if group.label %}
+      <div class="dh-section-head">
+        <h2 class="dh-label">{{ group.label }}</h2>
+      </div>
+    {% endif %}
+    <ul class="dh-list">
+      {% for item in group.items %}{{ rows.row(item) }}{% endfor %}
+    </ul>
+  {% endfor %}
+{% endblock %}

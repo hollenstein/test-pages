@@ -1,64 +1,20 @@
-<div class="intro" markdown>
-
-<!-- Any image works; it is cropped to a circle. Square images crop best. -->
-![Photo of David Hollenstein](assets/images/profile-picture.jpg){ .intro__photo }
-
-<div class="intro__text" markdown>
-
-# David Hollenstein
-
-Senior bioinformatician at the Max Perutz Labs mass spectrometry facility in Vienna. I build tools and pipelines for proteomics data analysis.
-{ .lead }
-
-I work on processing and quality control of quantitative proteomics data, on making analysis tools usable for scientists who aren't developers, and on tracking down why mass spectrometers misbehave.
-
-</div>
-</div>
-
-<div class="section-head" markdown>
-## Selected projects
-[All projects →](projects.md)
-</div>
-
-<div class="project-list" markdown>
-
-[msreport](https://github.com/hollenstein/msreport)
-:   Processing and analysis of quantitative proteomics results
-
-[xlsxreport](https://github.com/hollenstein/xlsxreport)
-:   Formatted Excel reports from tabular data
-
-[profasta](https://github.com/hollenstein/profasta)
-:   Working with protein FASTA files
-
-</div>
-
-<div class="section-head" markdown>
-## Selected publications
-[All publications →](publications.md)
-</div>
-
-<!-- TODO: fill in three selected publications (link to DOI) -->
-<div class="pub-list" markdown>
-
-[\[PAPER TITLE\]](#)
-:   [Journal], [Year] · My part: [ONE LINE]
-
-[\[PAPER TITLE\]](#)
-:   [Journal], [Year] · My part: [ONE LINE]
-
-[\[PAPER TITLE\]](#)
-:   [Journal], [Year] · My part: [ONE LINE]
-
-</div>
-
-<div class="tiles" markdown>
-
-- [Talks & posters →](talks.md)
-  Slides and posters
-- [Notes →](notes/index.md)
-  Short technical write-ups
-- [Community →](community.md)
-  Hackathons, workshops, teaching
-
-</div>
+---
+template: home.html
+tagline: I solve difficult problems where proteomics, mass spectrometry and computation meet.
+intro: >
+  I work at the interface between researchers, instruments and computational
+  methods: developing and evaluating methods, building analysis software,
+  tracking down instrument problems, and helping researchers design
+  experiments that give clear answers.
+current: Currently senior bioinformatician at the mass spectrometry facility of the Max Perutz Labs, Vienna.
+work:
+  - { year: "TODO", tag: Methods, title: "TODO method study title", text: "TODO one line on what was developed or evaluated", url: "TODO" }
+  - { year: "TODO", tag: Instruments, title: "TODO instrument case title", text: "TODO one line on the problem and how it was found", url: "TODO" }
+  - { year: "TODO", tag: Software, title: msreport, text: "Processing and analysis of quantitative proteomics results", url: "https://github.com/hollenstein/msreport" }
+  - { year: "TODO", tag: Experimental design, title: "TODO experimental design example", text: "TODO one line on a project you helped shape", url: "TODO" }
+# TODO: three selected publications, url = DOI link
+publications:
+  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
+  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
+  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
+---

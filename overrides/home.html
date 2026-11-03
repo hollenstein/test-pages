@@ -1,0 +1,42 @@
+{#- Homepage: all text comes from the front matter of docs/index.md. -#}
+{% extends "main.html" %}
+
+{% block htmltitle %}<title>{{ config.site_name }}</title>{% endblock %}
+
+{% block content %}
+  {% import "partials/rows.html" as rows with context %}
+  {% set m = page.meta %}
+
+  <section class="dh-hero">
+    <img class="dh-photo" src="{{ 'assets/images/profile-picture.jpg' | url }}" alt="Portrait of David Hollenstein" width="120" height="120">
+    <div>
+      <h1 class="dh-h1">{{ config.site_name }}</h1>
+      <p class="dh-tagline">{{ m.tagline }}</p>
+    </div>
+  </section>
+
+  <p class="dh-intro">{{ m.intro }}</p>
+  <p class="dh-current">{{ m.current }}</p>
+
+  <div class="dh-section-head">
+    <h2 class="dh-label">Selected work</h2>
+    <a class="dh-more tap" href="{{ 'work/' | url }}">All work →</a>
+  </div>
+  <ul class="dh-list">
+    {% for item in m.work %}{{ rows.row(item) }}{% endfor %}
+  </ul>
+
+  <div class="dh-section-head">
+    <h2 class="dh-label">Selected publications</h2>
+    <a class="dh-more tap" href="{{ 'publications/' | url }}">All publications →</a>
+  </div>
+  <ul class="dh-list">
+    {% for item in m.publications %}{{ rows.row(item) }}{% endfor %}
+  </ul>
+
+  <p class="dh-also"><em>Also:</em>&nbsp;
+    <a class="tap" href="{{ 'talks/' | url }}">Talks &amp; posters</a> <span aria-hidden="true">·</span>
+    <a class="tap" href="{{ 'notes/' | url }}">Notes</a> <span aria-hidden="true">·</span>
+    <a class="tap" href="{{ 'community/' | url }}">Community</a>
+  </p>
+{% endblock %}

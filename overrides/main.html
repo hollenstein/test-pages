@@ -1,7 +1,8 @@
 {#-
-  Site layout: drops the documentation chrome (header, tabs, sidebars,
-  breadcrumbs) and renders a simple top bar and footer inside
-  .md-container, which site.css styles as the centered page column.
+  Layout of every page: drops the documentation chrome (header, tabs, sidebars)
+  and renders a simple header and footer inside .md-container, which site.css
+  styles as the centered page column. Links come from [project.extra] in
+  zensical.toml.
 -#}
 {% extends "base.html" %}
 
@@ -9,33 +10,33 @@
 {% block tabs %}{% endblock %}
 {% block site_nav %}{% endblock %}
 
+{#-
+  The theme's JavaScript bundle aborts without the theme's header element, and
+  this site uses none of its features, so it isn't loaded at all.
+-#}
+{% block config %}{% endblock %}
+{% block scripts %}{% endblock %}
+
 {% block hero %}
-  <header class="topbar">
-    <a class="topbar__name" href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}">{{ config.site_name }}</a>
-    <nav class="topbar__links" aria-label="Main">
-      {% for item in config.extra.topbar %}
-        <a href="{{ item.link | url }}">{{ item.name }}</a>
-      {% endfor %}
+  <header class="dh-header">
+    <nav class="dh-nav" aria-label="Main">
+      <a class="dh-name tap" href="{{ nav.homepage.url | url }}">{{ config.site_name }}</a>
+      <div class="dh-links">
+        {% for item in config.extra.topbar %}
+          <a class="tap" href="{{ item.link | url }}">{{ item.name }}</a>
+        {% endfor %}
+      </div>
     </nav>
   </header>
 {% endblock %}
 
-{% block container %}
-  <div class="md-content" data-md-component="content">
-    <article class="md-content__inner md-typeset">
-      <a id="__skip" tabindex="-1"></a>
-      {{ page.content }}
-    </article>
-  </div>
-{% endblock %}
-
 {% block footer %}
-  <footer class="site-footer">
-    <nav class="site-footer__links" aria-label="Contact">
+  <footer class="dh-footer">
+    <nav class="dh-links" aria-label="Contact">
       {% for item in config.extra.footer_links %}
-        <a href="{{ item.link | url }}">{{ item.name }}</a>
+        <a class="tap" href="{{ item.link | url }}">{{ item.name }}</a>
       {% endfor %}
     </nav>
-    <p class="site-footer__note">{{ config.extra.footer_note }}</p>
+    <p class="dh-footer__note">{{ config.extra.footer_note }}</p>
   </footer>
 {% endblock %}

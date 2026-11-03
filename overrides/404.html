@@ -1,0 +1,7 @@
+{#- GitHub Pages serves /404.html, which the theme builds from this template. -#}
+{% extends "main.html" %}
+
+{% block content %}
+  <h1>Page not found</h1>
+  <p>This page doesn't exist. <a href="{{ nav.homepage.url | url }}">Back to the homepage</a>.</p>
+{% endblock %}

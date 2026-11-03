@@ -1,0 +1,26 @@
+{#-
+  One row of a year list. Fields come from page front matter:
+  year, title, url, and either journal + part, tag + text, or text alone.
+  An empty url or the placeholder "TODO" renders the title without a link.
+-#}
+{% macro row(item) %}
+  <li class="dh-row">
+    <span class="dh-year">{{ item.year }}</span>
+    <div class="dh-body">
+      {% if item.url and item.url != "TODO" %}
+        <a class="dh-title" href="{{ item.url | url }}">{{ item.title }}</a>
+      {% else %}
+        <span class="dh-title">{{ item.title }}</span>
+      {% endif %}
+      <span class="dh-meta">
+        {%- if item.journal -%}
+          <em class="dh-journal">{{ item.journal }}</em> · My part: {{ item.part }}
+        {%- elif item.tag -%}
+          <span class="dh-tag">{{ item.tag }}</span> · {{ item.text }}
+        {%- else -%}
+          {{ item.text }}
+        {%- endif -%}
+      </span>
+    </div>
+  </li>
+{% endmacro %}

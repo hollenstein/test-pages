@@ -1,4 +1,9 @@
-# Talks & posters
+---
+template: list.html
+# TODO: talks and posters; text = event, url = slide/poster PDF (e.g. stored under docs/assets/talks/)
+groups:
+  - items:
+      - { year: "TODO", title: "TODO", text: "TODO", url: "TODO" }
+---
 
-!!! note "TODO"
-    Talks and posters with event, date and links to the slide/poster PDFs (e.g. stored under `docs/assets/talks/`).
+# Talks & posters

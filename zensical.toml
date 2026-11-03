@@ -8,7 +8,7 @@ copyright = "Copyright &copy; 2026 David M. Hollenstein"
 
 nav = [
   { "Home" = "index.md" },
-  { "Projects" = "projects.md" },
+  { "Work" = "work.md" },
   { "Publications" = "publications.md" },
   { "Talks" = "talks.md" },
   { "Notes" = "notes/index.md" },
@@ -22,7 +22,12 @@ custom_dir = "overrides"
 language = "en"
 # Fonts are self-hosted, see docs/assets/stylesheets/site.css
 font = false
+favicon = "assets/images/favicon.svg"
 features = []
+
+# The custom header has no search box
+[project.plugins.search]
+enabled = false
 
 [project.extra]
 # Right-aligned text in the footer
@@ -30,8 +35,8 @@ footer_note = "Personal views, not the facility's."
 
 # Links in the top bar (right side). Paths are relative to the site root.
 [[project.extra.topbar]]
-name = "Projects"
-link = "projects/"
+name = "Work"
+link = "work/"
 
 [[project.extra.topbar]]
 name = "Publications"

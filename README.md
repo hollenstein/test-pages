@@ -18,7 +18,7 @@ All pages are Markdown files in `docs/`:
 | File                    | Page                                   |
 | ----------------------- | -------------------------------------- |
 | `docs/index.md`         | Landing page                           |
-| `docs/projects.md`      | Projects                               |
+| `docs/work.md`          | Work                                   |
 | `docs/publications.md`  | Publications                           |
 | `docs/talks.md`         | Talks & posters (put PDFs in `docs/assets/`) |
 | `docs/notes/index.md`   | Notes (add one `.md` file per note)    |
@@ -26,25 +26,27 @@ All pages are Markdown files in `docs/`:
 
 Open TODOs are marked with `TODO` (`grep -rn TODO docs zensical.toml`).
 
-The landing page uses plain Markdown inside `<div class="…" markdown>` wrappers that only select the styling:
+The landing page, Work, Publications and Talks are lists of rows, edited as YAML in the page's front matter, one row per line:
 
-- **Projects / publications**: definition lists, one entry each:
+```yaml
+- { year: "2024", tag: Software, title: msreport, text: "One line of description", url: "https://github.com/hollenstein/msreport" }
+- { year: "2024", title: "Paper title", journal: "Journal", part: "One line on my part", url: "https://doi.org/…" }
+```
 
-  ```markdown
-  [msreport](https://github.com/hollenstein/msreport)
-  :   Processing and analysis of quantitative proteomics results
-  ```
+A row shows either `journal` and `part`, or an optional `tag` and `text`. Without a real `url` (empty or `"TODO"`) the title isn't a link. Quote values that contain a colon, comma or brace.
 
-- **Tiles**: a list; the link fills the whole tile, the second line is the description.
-- **Photo**: `docs/assets/images/profile-picture.jpg` (currently a copy of the GitHub avatar). Any image with the `{ .intro__photo }` class is cropped to a circle; square images crop best.
+- **Landing page**: `tagline`, `intro`, `current`, `work` and `publications` in `docs/index.md`.
+- **Work, Publications, Talks**: `groups` in the page; each group has `items` and an optional `label`.
+- **Photo**: `docs/assets/images/profile-picture.jpg` (currently a copy of the GitHub avatar), cropped to a circle; square images crop best.
 
 Top bar links, footer links and the footer note are set in `zensical.toml` under `[project.extra]`. New pages also go into `nav` there.
 
 ## Layout and styling
 
-- `overrides/main.html` replaces the theme's header, sidebars and footer with the simple top bar and footer.
+- `overrides/main.html` replaces the theme's header, sidebars and footer on every page with the simple header and footer.
+- `overrides/home.html` (landing page) and `overrides/list.html` (row pages) render the front matter; `overrides/partials/rows.html` is the row they share. `overrides/404.html` is the "not found" page.
 - `docs/assets/stylesheets/site.css` holds all styling (colors are CSS variables at the top).
-- Fonts (Inter, Source Serif 4) are self-hosted from `docs/assets/fonts/`; no requests go to Google Fonts.
+- Fonts (Inter, Source Serif 4, IBM Plex Mono) are self-hosted from `docs/assets/fonts/`; no requests go to Google Fonts.
 
 ## Deployment
 
