@@ -1,20 +1,21 @@
 ---
 template: home.html
-tagline: I solve difficult problems where proteomics, mass spectrometry and computation meet.
+tagline: I solve difficult problems where biology, mass spectrometry and computation meet.
 intro: >
-  I work at the interface between researchers, instruments and computational
-  methods: developing and evaluating methods, building analysis software,
-  tracking down instrument problems, and helping researchers design
-  experiments that give clear answers.
-current: Currently senior bioinformatician at the mass spectrometry facility of the Max Perutz Labs, Vienna.
+  My background spans mass spectrometry-based proteomics and molecular biology.
+  I work between researchers, instruments and data analysis: evaluating methods,
+  tracking down instrument problems, helping researchers design experiments, and
+  building the standards and tools that make our analyses reproducible and
+  efficient.
+current: Currently senior scientist at the Mass Spectrometry Facility of the Max Perutz Labs, Vienna.
+# One row per category, using the same names as the groups in work.md
 work:
-  - { year: "TODO", tag: Methods, title: "TODO method study title", text: "TODO one line on what was developed or evaluated", url: "TODO" }
-  - { year: "TODO", tag: Instruments, title: "TODO instrument case title", text: "TODO one line on the problem and how it was found", url: "TODO" }
-  - { year: "TODO", tag: Software, title: msreport, text: "Processing and analysis of quantitative proteomics results", url: "https://github.com/hollenstein/msreport" }
-  - { year: "TODO", tag: Experimental design, title: "TODO experimental design example", text: "TODO one line on a project you helped shape", url: "TODO" }
-# TODO: three selected publications, url = DOI link
+  - { year: "Since 2022", tag: "Facility practice", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data, from shared standards to the libraries behind them.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }
+  - { year: "2026", tag: "Methods", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and 60 to 100 SPD methods, from peak behavior and load response to a realistic benchmark on the Astral.", url: "" }
+  - { year: "2026", tag: "Instruments", title: "timsTOF titration", text: "Found a non-linear intensity response across sample loads, especially in MS1.", url: "" }
+  - { year: "2021", tag: "Biology through proteomics", title: "A phosphatase-driven stress response", text: "Proposed a mechanism that went against the kinase-centered view of stress signaling, and designed the experiments to validate it.", url: "https://doi.org/10.15252/embr.202152476" }
 publications:
-  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
-  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
-  - { year: "TODO", title: "TODO", journal: "TODO", part: "TODO", url: "TODO" }
+  - { year: "2024", title: "Decoding the function of Atg13 phosphorylation reveals a role of Atg11 in bulk autophagy initiation", journal: "EMBO Reports", part: "Co-corresponding author. Co-supervised the PhD student in her final two years and reshaped the project.", url: "https://doi.org/10.1038/s44319-023-00055-9" }
+  - { year: "2023", title: "Chemical acetylation of ligands and two-step digestion protocol for reducing codigestion in affinity purification-mass spectrometry", journal: "Journal of Proteome Research", part: "Co-developed the method, a small practical fix that is still used in our facility and elsewhere.", url: "https://doi.org/10.1021/acs.jproteome.3c00424" }
+  - { year: "2021", title: "A phosphatase-centric mechanism drives stress signaling response", journal: "EMBO Reports", part: "Led the experiments, mass spectrometry and data analysis, proposed the mechanism, and co-wrote the paper.", url: "https://doi.org/10.15252/embr.202152476" }
 ---

@@ -1,21 +1,38 @@
 ---
 template: list.html
-# TODO: full list; use the same group names as the tags on the homepage
+# Curated, not complete: keep 3 to 5 entries per group and replace the weakest
+# when something better comes along. Publications and talks hold the full record.
+# Group names match the tags on the homepage.
 groups:
+  - label: Facility practice
+    items:
+      - { year: "Since 2022", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data: shared standards, notebook templates and the libraries behind them, plus a project setup app and a team knowledge hub.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }
+      # Add once RawTrace QC is released:
+      # - { year: "2026", title: "RawTrace QC", text: "Interactive TIC and scan-level QC reports from Thermo and Bruker raw files. GUI prototype by Weiqiang Chen.", url: "https://github.com/maxperutzlabs-ms/rawtrace-qc" }
+      - { year: "2024", title: "Facility contaminants database", text: "Took over our contaminant FASTA file, a custom file in a MaxQuant folder, and made it a public, versioned resource with automated validation and releases.", url: "https://github.com/maxperutzlabs-ms/perutz-ms-contaminants" }
+      - { year: "2022", title: "msreport", text: "The workhorse of our facility for post-processing and analyzing quantitative proteomics results.", url: "https://github.com/hollenstein/msreport" }
+      - { year: "2022", title: "xlsxreport", text: "Template-driven, formatted Excel reports from data tables, used for our facility's deliverables to researchers.", url: "https://github.com/hollenstein/xlsxreport" }
   - label: Methods
     items:
-      - { year: "TODO", title: "TODO", text: "TODO", url: "TODO" }
+      - { year: "2026", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and 60, 80 and 100 SPD methods: peak width, overloading and intensity response in titrations, data points per peak on the Astral, and a realistic benchmark.", url: "" }
+      - { year: "2023", title: "Reducing ligand co-digestion in AP-MS", text: "Co-developed a simple acetylation and two-step digestion protocol, recognized with the APMA Society Medal in 2024.", url: "https://doi.org/10.1021/acs.jproteome.3c00424" }
   - label: Instruments
     items:
-      - { year: "TODO", title: "TODO", text: "TODO", url: "TODO" }
-  - label: Software
+      - { year: "2026", title: "timsTOF titration", text: "Found a non-linear intensity response across sample loads, especially in MS1.", url: "" }
+      - { year: "2025", title: "MS1 shifts on the Astral", text: "Helped characterize occasional massive shifts in MS1 scans on our instrument and reported them to Thermo.", url: "" }
+      - { year: "2024", title: "FAIMS compensation voltage stability", text: "Found that FAIMS compensation voltage is not calibrated, and analyzed its stability over time and across units.", url: "" }
+      - { year: "2023", title: "FAIMS mass shift on the Exploris", text: "Helped characterize a sudden mass shift in part of the precursors and reported it to Thermo, who fixed it.", url: "" }
+  - label: Biology through proteomics
     items:
-      - { year: "TODO", title: msreport, text: "Processing and analysis of quantitative proteomics results", url: "https://github.com/hollenstein/msreport" }
-      - { year: "TODO", title: xlsxreport, text: "Formatted Excel reports from tabular data", url: "https://github.com/hollenstein/xlsxreport" }
-      - { year: "TODO", title: profasta, text: "Working with protein FASTA files", url: "https://github.com/hollenstein/profasta" }
-  - label: Experimental design
+      - { year: "2025", title: "Phase separation in selective autophagy", text: "Mass spectrometry analysis, plus help with interpretation and visualization, in a study of how autophagy initiation hubs form on cargo.", url: "https://doi.org/10.1038/s41556-024-01572-y" }
+      - { year: "2024", title: "Atg13 phosphorylation in autophagy", text: "Functional analysis of 48 in vivo phosphorylation sites on Atg13. Co-corresponding author.", url: "https://doi.org/10.1038/s44319-023-00055-9" }
+      - { year: "2021", title: "A phosphatase-driven stress response", text: "Proposed a mechanism that went against the kinase-centered view of stress signaling, and designed the experiments to validate it.", url: "https://doi.org/10.15252/embr.202152476" }
+      - { year: "2018", title: "Multi-site phosphorylation of Ste5", text: "Detailed phosphoproteomic characterization, with custom analysis to deal with technical issues and help interpret many sites in the same region.", url: "https://doi.org/10.1016/j.molcel.2018.02.018" }
+  - label: Supervision
     items:
-      - { year: "TODO", title: "TODO", text: "TODO", url: "TODO" }
+      - { year: "2026", title: "Jan Valasek, high-throughput project", text: "Co-led the project and co-supervised Jan's two-month PhD internship.", url: "" }
+      - { year: "2022–2026", title: "Riccardo Babic, PhD student", text: "Informal mentoring during the PhD.", url: "" }
+      - { year: "2022–2024", title: "Anuradha Bhattacharya, PhD student", text: "Co-supervised her PhD project on Atg13 phosphorylation and reshaped the project.", url: "https://doi.org/10.1038/s44319-023-00055-9" }
 ---
 
 # Work

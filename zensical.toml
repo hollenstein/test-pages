@@ -1,7 +1,7 @@
 [project]
 site_url = "https://hollenstein.github.io/"
 site_name = "David Hollenstein"
-site_description = "Personal website of David M. Hollenstein, bioinformatician in proteomics"
+site_description = "Personal website of David M. Hollenstein, scientist in mass spectrometry-based proteomics"
 site_author = "David M. Hollenstein"
 
 copyright = "Copyright &copy; 2026 David M. Hollenstein"
@@ -50,6 +50,10 @@ link = "talks/"
 name = "Notes"
 link = "notes/"
 
+[[project.extra.topbar]]
+name = "Community"
+link = "community/"
+
 # Links in the footer (left side)
 [[project.extra.footer_links]]
 name = "GitHub"
@@ -57,15 +61,15 @@ link = "https://github.com/hollenstein"
 
 [[project.extra.footer_links]]
 name = "LinkedIn"
-link = "#"  # TODO: LinkedIn profile URL
+link = "https://www.linkedin.com/in/david-maria-hollenstein"
 
 [[project.extra.footer_links]]
 name = "ORCID"
-link = "#"  # TODO: https://orcid.org/<your-id>
+link = "https://orcid.org/0000-0002-1977-1556"
 
 [[project.extra.footer_links]]
 name = "Email"
-link = "#"  # TODO: mailto:<address>
+link = "mailto:hollenstein.david@gmail.com"
 
 [project.markdown_extensions]
 abbr = {}

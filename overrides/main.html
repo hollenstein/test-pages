@@ -33,8 +33,9 @@
 {% block footer %}
   <footer class="dh-footer">
     <nav class="dh-links" aria-label="Contact">
+      {#- Footer links are absolute; the url filter would break mailto: links. -#}
       {% for item in config.extra.footer_links %}
-        <a class="tap" href="{{ item.link | url }}">{{ item.name }}</a>
+        <a class="tap" href="{{ item.link }}">{{ item.name }}</a>
       {% endfor %}
     </nav>
     <p class="dh-footer__note">{{ config.extra.footer_note }}</p>
