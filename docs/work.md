@@ -7,8 +7,7 @@ groups:
   - label: Facility practice
     items:
       - { year: "Since 2022", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data: shared standards, notebook templates and the libraries behind them, plus a project setup app and a team knowledge hub.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }
-      # Add once RawTrace QC is released:
-      # - { year: "2026", title: "RawTrace QC", text: "Interactive TIC and scan-level QC reports from Thermo and Bruker raw files. GUI prototype by Weiqiang Chen.", url: "https://github.com/maxperutzlabs-ms/rawtrace-qc" }
+      - { year: "2026", title: "rawtrace-qc", text: "Interactive HTML reports from Thermo and Bruker raw files, for comparing runs and spotting problems. Built on a GUI prototype by Weiqiang Chen. Available on PyPI.", url: "https://github.com/maxperutzlabs-ms/rawtrace-qc" }
       - { year: "2024", title: "Facility contaminants database", text: "Took over our contaminant FASTA file, a custom file in a MaxQuant folder, and made it a public, versioned resource with automated validation and releases.", url: "https://github.com/maxperutzlabs-ms/perutz-ms-contaminants" }
       - { year: "2022", title: "msreport", text: "The workhorse of our facility for post-processing and analyzing quantitative proteomics results.", url: "https://github.com/hollenstein/msreport" }
       - { year: "2022", title: "xlsxreport", text: "Template-driven, formatted Excel reports from data tables, used for our facility's deliverables to researchers.", url: "https://github.com/hollenstein/xlsxreport" }
