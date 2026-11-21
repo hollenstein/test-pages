@@ -10,8 +10,8 @@ groups:
       - { year: "Since 2022", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data: shared standards, notebook templates and the libraries behind them, plus a project setup app and a team knowledge hub.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }
       - { year: "2026", title: "rawtrace-qc", text: "Interactive HTML reports from Thermo and Bruker raw files, for comparing runs and spotting problems. Built on a GUI prototype by Weiqiang Chen. Available on PyPI.", url: "https://github.com/maxperutzlabs-ms/rawtrace-qc" }
       - { year: "2024", title: "Facility contaminants database", text: "Took over our contaminant FASTA file, a custom file in a MaxQuant folder, and made it a public, versioned resource with automated validation and releases.", url: "https://github.com/maxperutzlabs-ms/perutz-ms-contaminants" }
-      - { year: "2022", title: "msreport", text: "The workhorse of our facility for post-processing and analyzing quantitative proteomics results.", url: "https://github.com/hollenstein/msreport" }
-      - { year: "2022", title: "xlsxreport", text: "Template-driven, formatted Excel reports from data tables, used for our facility's deliverables to researchers.", url: "https://github.com/hollenstein/xlsxreport" }
+      - { year: "2022", title: "msreport", text: "Python library for post-processing and analyzing quantitative proteomics results, the workhorse of our facility. Available on PyPI.", url: "https://github.com/hollenstein/msreport" }
+      - { year: "2022", title: "xlsxreport", text: "Python library for template-driven, formatted Excel reports from data tables, used for our facility's deliverables to researchers. Available on PyPI.", url: "https://github.com/hollenstein/xlsxreport" }
   - label: Methods
     items:
       - { year: "2026", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and 60, 80 and 100 SPD methods: peak width, overloading and intensity response in titrations, data points per peak on the Astral, and a realistic benchmark.", url: "" }
