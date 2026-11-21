@@ -15,15 +15,30 @@ nav = [
   { "Community" = "community.md" },
 ]
 
-extra_css = ["assets/stylesheets/site.css"]
+extra_css = ["assets/stylesheets/theme.css"]
 
 [project.theme]
 custom_dir = "overrides"
 language = "en"
-# Fonts are self-hosted, see docs/assets/stylesheets/site.css
+# Fonts are self-hosted, see docs/assets/stylesheets/theme.css
 font = false
 favicon = "assets/images/favicon.svg"
 features = []
+
+# Two themes, warm grey (light) and black (dark), restyled in theme.css. The
+# first visit follows the system setting; the toggle in the header overrides it.
+# To fix one theme and hide the toggle, keep only its entry and drop `media`.
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark theme"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light theme"
 
 # The custom header has no search box
 [project.plugins.search]

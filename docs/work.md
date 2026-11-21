@@ -1,5 +1,6 @@
 ---
 template: list.html
+title: Work
 # Curated, not complete: keep 3 to 5 entries per group and replace the weakest
 # when something better comes along. Publications and talks hold the full record.
 # Group names match the tags on the homepage.
@@ -34,4 +35,4 @@ groups:
       - { year: "2022–2024", title: "Anuradha Bhattacharya, PhD student", text: "Co-supervised her PhD project on Atg13 phosphorylation and reshaped the project.", url: "https://doi.org/10.1038/s44319-023-00055-9" }
 ---
 
-# Work
+Projects from the facility: the practices and tools behind how we analyze and report data, method evaluations, and instrument investigations. Most of the code is public, on the [facility's GitHub](https://github.com/maxperutzlabs-ms) and [my own](https://github.com/hollenstein).

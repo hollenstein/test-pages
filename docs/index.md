@@ -1,13 +1,18 @@
 ---
 template: home.html
-tagline: I solve difficult problems where biology, mass spectrometry and computation meet.
+#   is a non-breaking space: keeps "mass spectrometry" on one line
+tagline: "I solve difficult problems where biology, mass spectrometry and computation meet."
 intro: >
   My background spans mass spectrometry-based proteomics and molecular biology.
   I work between researchers, instruments and data analysis: evaluating methods,
   tracking down instrument problems, helping researchers design experiments, and
   building the standards and tools that make our analyses reproducible and
   efficient.
-current: Currently senior scientist at the Mass Spectrometry Facility of the Max Perutz Labs, Vienna.
+role: Senior scientist, Mass Spectrometry Facility, Max Perutz Labs, Vienna
+# Buttons under the intro
+profiles:
+  - { name: GitHub, url: "https://github.com/hollenstein" }
+  - { name: Facility website, url: "https://www.maxperutzlabs.ac.at/research/facilities/mass-spectrometry-facility" }
 # One row per category, using the same names as the groups in work.md
 work:
   - { year: "Since 2022", tag: "Facility practice", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data, from shared standards to the libraries behind them.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }

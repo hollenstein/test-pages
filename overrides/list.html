@@ -1,20 +1,36 @@
 {#-
-  Subpage made of year rows: the page's Markdown, followed by the rows in the
-  `groups` front matter. A group's `label` is optional.
+  Subpage on the homepage grid: a head row with the page title (front matter
+  `title`) on the left and the page's Markdown, its intro, on the right; then
+  one section per group in the `groups` front matter, with the group label on
+  the left and its rows on the right. A group without a label puts its rows
+  right under the intro, and its row titles move up a heading level.
 -#}
 {% extends "main.html" %}
 
 {% block content %}
   {% import "partials/rows.html" as rows with context %}
-  {{ page.content }}
+
+  <section class="dh-split dh-split--head">
+    {#- page.title is the nav label when the page is in nav; front matter `title` wins -#}
+    <h1 class="dh-page-title">{{ page.meta.title or page.title }}</h1>
+    <div class="dh-page-intro">{{ page.content }}</div>
+  </section>
+
   {% for group in page.meta.groups %}
     {% if group.label %}
-      <div class="dh-section-head">
-        <h2 class="dh-label">{{ group.label }}</h2>
-      </div>
+      <section class="dh-split">
+        <h2 class="dh-group">{{ group.label }}</h2>
+        <div class="dh-list dh-list--flush">
+          {% for item in group.items %}{{ rows.row(item) }}{% endfor %}
+        </div>
+      </section>
+    {% else %}
+      <section class="dh-split dh-split--list">
+        <div></div>
+        <div class="dh-list">
+          {% for item in group.items %}{{ rows.row(item, 2) }}{% endfor %}
+        </div>
+      </section>
     {% endif %}
-    <ul class="dh-list">
-      {% for item in group.items %}{{ rows.row(item) }}{% endfor %}
-    </ul>
   {% endfor %}
 {% endblock %}

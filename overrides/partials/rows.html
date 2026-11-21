@@ -1,26 +1,32 @@
 {#-
-  One row of a year list. Fields come from page front matter:
-  year, title, url, and either journal + part, tag + text, or text alone.
+  One row of a year list. Fields come from page front matter: year, title,
+  url, an optional award, and one of
+    - journal + part (publications) or venue + optional text (talks):
+      title in the sans font, then the journal or venue in accent italics
+    - optional tag + text (work, community): serif title, tag as category
   An empty url or the placeholder "TODO" renders the title without a link.
+  `level` is the heading level of the row title.
 -#}
-{% macro row(item) %}
-  <li class="dh-row">
-    <span class="dh-year">{{ item.year }}</span>
-    <div class="dh-body">
-      {% if item.url and item.url != "TODO" %}
-        <a class="dh-title" href="{{ item.url | url }}">{{ item.title }}</a>
-      {% else %}
-        <span class="dh-title">{{ item.title }}</span>
-      {% endif %}
-      <span class="dh-meta">
-        {%- if item.journal -%}
-          <em class="dh-journal">{{ item.journal }}</em> · My part: {{ item.part }}
-        {%- elif item.tag -%}
-          <span class="dh-tag">{{ item.tag }}</span> · {{ item.text }}
+{% macro row(item, level=3) %}
+  {% set source = item.journal or item.venue %}
+  <article class="dh-row">
+    <p class="dh-year">{{ item.year }}</p>
+    <div>
+      <h{{ level }} class="{{ 'dh-pub-title' if source else 'dh-item-title' }}">
+        {%- if item.url and item.url != "TODO" -%}
+          <a href="{{ item.url | url }}">{{ item.title }}</a>
         {%- else -%}
-          {{ item.text }}
+          {{ item.title }}
         {%- endif -%}
-      </span>
+      </h{{ level }}>
+      {% if source %}<p class="dh-journal">{{ source }}</p>{% endif %}
+      {% if item.tag %}<p class="dh-category">{{ item.tag }}</p>{% endif %}
+      {% if item.part %}
+        <p class="dh-desc">My part: {{ item.part }}</p>
+      {% elif item.text %}
+        <p class="dh-desc">{{ item.text }}</p>
+      {% endif %}
+      {% if item.award %}<p class="dh-award">{{ item.award }}</p>{% endif %}
     </div>
-  </li>
+  </article>
 {% endmacro %}

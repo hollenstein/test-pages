@@ -1,5 +1,6 @@
 ---
 template: list.html
+title: Publications
 # Add when published: Tardigrade collaboration (accepted, all MS analysis),
 # SFB consortium collaboration (in revision, minor supporting work).
 groups:
@@ -29,6 +30,4 @@ groups:
       - { year: "2015", title: "Comprehensive cross-linking mass spectrometry reveals parallel orientation and flexible conformations of plant HOP2-MND1", journal: "Journal of Proteome Research", part: "Contributed to the mass spectrometry work.", url: "https://doi.org/10.1021/acs.jproteome.5b00903" }
 ---
 
-# Publications
-
-Also on [ORCID](https://orcid.org/0000-0002-1977-1556) and [Google Scholar](https://scholar.google.com/citations?user=Ayj5aGUAAAAJ&hl=en).
+Papers I led, and papers I contributed mass spectrometry or analysis to. The complete list, with citations, is on [Google Scholar](https://scholar.google.com/citations?user=Ayj5aGUAAAAJ&hl=en).
