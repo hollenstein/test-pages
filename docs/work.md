@@ -24,8 +24,8 @@ groups:
       - { year: "2023", title: "FAIMS mass shift on the Exploris", text: "Helped characterize a sudden mass shift in part of the precursors and reported it to Thermo, who fixed it.", url: "" }
   - label: Biology through proteomics
     items:
+      - { year: "2026", title: "Desiccation tolerance in tardigrades", text: "Mass spectrometry data analysis and interpretation, plus help with visualization, in a study of the cellular basis of anhydrobiosis.", url: "https://doi.org/10.1038/s41586-026-11365-y" }
       - { year: "2025", title: "Phase separation in selective autophagy", text: "Mass spectrometry analysis, plus help with interpretation and visualization, in a study of how autophagy initiation hubs form on cargo.", url: "https://doi.org/10.1038/s41556-024-01572-y" }
-      - { year: "2024", title: "Atg13 phosphorylation in autophagy", text: "Functional analysis of 48 in vivo phosphorylation sites on Atg13. Co-corresponding author.", url: "https://doi.org/10.1038/s44319-023-00055-9" }
       - { year: "2021", title: "A phosphatase-driven stress response", text: "Proposed a mechanism that went against the kinase-centered view of stress signaling, and designed the experiments to validate it.", url: "https://doi.org/10.15252/embr.202152476" }
       - { year: "2018", title: "Multi-site phosphorylation of Ste5", text: "Detailed phosphoproteomic characterization, with custom analysis to deal with technical issues and help interpret many sites in the same region.", url: "https://doi.org/10.1016/j.molcel.2018.02.018" }
   - label: Supervision

@@ -1,8 +1,7 @@
 ---
 template: list.html
 title: Publications
-# Add when published: Tardigrade collaboration (accepted, all MS analysis),
-# SFB consortium collaboration (in revision, minor supporting work).
+# Add when published: SFB consortium collaboration (in revision, minor supporting work).
 groups:
   - label: Papers I led
     items:
@@ -15,6 +14,7 @@ groups:
       - { year: "2019", title: "Vac8 spatially confines autophagosome formation at the vacuole in S. cerevisiae", journal: "Journal of Cell Science", part: "Led the project during my PhD.", url: "https://doi.org/10.1242/jcs.235002" }
   - label: Contributions
     items:
+      - { year: "2026", title: "Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis", journal: "Nature", part: "Analyzed and interpreted several mass spectrometry datasets, and helped with visualization and presenting the results in the manuscript.", url: "https://doi.org/10.1038/s41586-026-11365-y" }
       - { year: "2026", title: "A ULK1-MTFR1L feedback loop links mitochondrial fission, mitophagy and apoptosis", journal: "Journal of Cell Science", part: "Mass spectrometry analysis.", url: "https://doi.org/10.1242/jcs.264577" }
       - { year: "2026", title: "A DIA-based quantitative crosslinking mass spectrometry framework for dynamic structural proteomics", journal: "bioRxiv (preprint)", part: "Supported the project with discussions, critical feedback and review of the manuscript.", url: "https://doi.org/10.64898/2026.06.16.732730" }
       - { year: "2025", title: "Phase separation of initiation hubs on cargo is a trigger switch for selective autophagy", journal: "Nature Cell Biology", part: "Mass spectrometry analysis, plus help with interpretation and visualization.", url: "https://doi.org/10.1038/s41556-024-01572-y" }
