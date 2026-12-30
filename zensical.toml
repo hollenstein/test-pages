@@ -61,9 +61,10 @@ link = "publications/"
 name = "Talks"
 link = "talks/"
 
-[[project.extra.topbar]]
-name = "Notes"
-link = "notes/"
+# Hidden until there are notes; the page itself still exists
+# [[project.extra.topbar]]
+# name = "Notes"
+# link = "notes/"
 
 [[project.extra.topbar]]
 name = "Community"
