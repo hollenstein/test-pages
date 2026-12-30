@@ -26,7 +26,7 @@ All pages are Markdown files in `docs/`:
 
 Open TODOs are marked with `TODO` (`grep -rn TODO docs zensical.toml`).
 
-The landing page, Work, Publications and Talks are lists of rows, edited as YAML in the page's front matter, one row per line:
+The landing page, Work, Publications, Talks and Community are lists of rows, edited as YAML in the page's front matter, one row per line:
 
 ```yaml
 - { year: "2024", tag: Software, title: msreport, text: "One line of description", url: "https://github.com/hollenstein/msreport" }
@@ -37,9 +37,9 @@ A row shows either `journal` and `part` (publications), `venue` and an optional 
 
 - **Landing page**: `tagline`, `role`, `affiliation`, `degree`, `intro`, `profiles` (the buttons), `work` and `publications` in `docs/index.md`.
 - **Work, Publications, Talks, Community, Notes**: `title` in the front matter is the page title; the Markdown below the front matter is the intro next to it. `groups` holds the rows; each group has `items` and an optional `label`, and a group without a label sits right under the intro.
-- **Photo**: `docs/assets/images/profile-picture.jpg` (currently a copy of the GitHub avatar), cropped to a circle and shown in grayscale; square images crop best.
+- **Photo**: `docs/assets/images/profile-picture.jpg` (currently a copy of the GitHub avatar), cropped to a circle; square images crop best.
 
-Top bar links, footer links and the footer note are set in `zensical.toml` under `[project.extra]`. New pages also go into `nav` there.
+Top bar links, footer links and the footer note are set in `zensical.toml` under `[project.extra]`. New pages also go into `nav` under `[project]`.
 
 ## Layout and styling
 
