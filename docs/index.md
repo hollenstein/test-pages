@@ -8,7 +8,11 @@ intro: >
   tracking down instrument problems, helping researchers design experiments, and
   building the standards and tools that make our analyses reproducible and
   efficient.
-role: Senior scientist, Mass Spectrometry Facility, Max Perutz Labs, Vienna
+# Under the tagline, on two lines
+role: Senior scientist, Mass Spectrometry Facility
+affiliation: Max Perutz Labs, Vienna
+# Left of the intro
+degree: PhD in molecular biology
 # Buttons under the intro
 profiles:
   - { name: GitHub, url: "https://github.com/hollenstein" }

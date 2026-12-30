@@ -373,12 +373,20 @@ body {
   color: var(--dh-fg-lead);
 }
 
+.md-typeset .dh-role {
+  margin: 18px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--dh-accent);
+}
+
 /* Decorative spectrum; peaks use currentColor, the baseline is recolored here */
 .dh-spectrum {
   display: block;
   width: 100%;
   height: 72px;
-  margin-top: 56px;
+  margin-top: 40px;
   color: var(--dh-accent);
 }
 
@@ -396,11 +404,11 @@ body {
 }
 
 .md-typeset .dh-split--intro {
-  padding: 56px 0 64px;
+  padding: 40px 0 64px;
   border-top: 0;
 }
 
-.md-typeset .dh-role {
+.md-typeset .dh-degree {
   margin: 0;
   font-size: 14px;
   line-height: 1.6;
