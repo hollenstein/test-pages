@@ -39,9 +39,10 @@
    "default" is the warm grey (light) theme, "slate" the black (dark) one;
    the palette toggle in the header switches between them.
    The accent is burnished brass in three roles: "accent" for text, lines
-   and fills, "accent-hover" for hovered links, "accent-decor" for the
-   spectrum. Brass is too pale for text on the warm grey, so the
-   light theme uses darker shades for everything but decoration.
+   and fills, "accent-fine" for thin italics, "accent-hover" for hovered
+   links, "accent-decor" for the spectrum. Brass is too pale for text on the
+   warm grey, so the light theme uses darker shades for everything but
+   decoration.
    ------------------------------------------------------------------------ */
 
 [data-md-color-scheme="default"] {
@@ -55,6 +56,7 @@
   --dh-underline: #A89F94;
   --dh-baseline: #B9B1A6;
   --dh-accent: #845E21;
+  --dh-accent-fine: #735629;
   --dh-accent-hover: #735629;
   --dh-accent-decor: #C09248;
   --dh-on-accent: #FFFFFF;
@@ -71,6 +73,7 @@
   --dh-underline: #4A423B;
   --dh-baseline: #3A332D;
   --dh-accent: #C09248;
+  --dh-accent-fine: #C09248;
   --dh-accent-hover: #D5AA60;
   --dh-accent-decor: #C09248;
   --dh-on-accent: #000000;
@@ -196,6 +199,18 @@ body {
 
 .dh-nav .dh-links a[aria-current="page"] {
   color: var(--dh-accent);
+  font-weight: 700;
+}
+
+/* Reserves the width of the bold label, so that the links do not shift
+   from page to page */
+.dh-nav .dh-links a::after {
+  content: attr(data-label);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  font-weight: 700;
+  visibility: hidden;
 }
 
 .dh-nav .dh-links a[href]:hover,
@@ -604,9 +619,9 @@ body {
   font-family: var(--dh-serif);
   font-size: 19px;
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.3;
-  color: var(--dh-accent);
+  color: var(--dh-accent-fine);
 }
 
 .md-typeset .dh-desc {

@@ -17,7 +17,7 @@
         {% for item in config.extra.topbar %}
           {#- Active for the page itself and pages below it, e.g. notes/… -#}
           {% set active = page.url[:item.link | length] == item.link %}
-          <a class="tap" href="{{ item.link | url }}"{% if active %} aria-current="page"{% endif %}>{{ item.name }}</a>
+          <a class="tap" data-label="{{ item.name }}" href="{{ item.link | url }}"{% if active %} aria-current="page"{% endif %}>{{ item.name }}</a>
         {% endfor %}
       </div>
       {% if config.theme.palette and config.theme.palette is not mapping %}
