@@ -33,7 +33,7 @@ The landing page, Work, Publications and Talks are lists of rows, edited as YAML
 - { year: "2024", title: "Paper title", journal: "Journal", part: "One line on my part", url: "https://doi.org/…" }
 ```
 
-A row shows either `journal` and `part` (publications), `venue` and an optional `text` (talks), or an optional `tag` and `text`. An optional `award` shows as its own line at the end of the row. Without a real `url` (empty or `"TODO"`) the title isn't a link. Quote values that contain a colon, comma or brace.
+A row shows either `journal` and `part` (publications), `venue` and an optional `text` (talks), or an optional `tag` and `text`. An optional `award` shows as its own line at the end of the row. A title with a real `url` is an underlined link; without one (empty or `"TODO"`) it is plain text. Quote values that contain a colon, comma or brace.
 
 - **Landing page**: `tagline`, `role`, `affiliation`, `degree`, `intro`, `profiles` (the buttons), `work` and `publications` in `docs/index.md`.
 - **Work, Publications, Talks, Community, Notes**: `title` in the front matter is the page title; the Markdown below the front matter is the intro next to it. `groups` holds the rows; each group has `items` and an optional `label`, and a group without a label sits right under the intro.

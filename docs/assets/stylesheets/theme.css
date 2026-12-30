@@ -565,7 +565,7 @@ body {
 }
 
 .md-typeset .dh-item-title a {
-  text-decoration: none;
+  text-underline-offset: 5px;
 }
 
 .md-typeset .dh-pub-title {
