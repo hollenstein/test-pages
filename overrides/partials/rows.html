@@ -1,6 +1,7 @@
 {#-
   One row of a year list. Fields come from page front matter: year, title,
-  url, an optional award, and one of
+  url, optional authorship and award (one line, joined by a middle dot),
+  and one of
     - journal + part (publications) or venue + optional text (talks):
       title in the sans font, then the journal or venue in accent italics
     - optional tag + text (work, community): serif title, tag as category
@@ -21,12 +22,12 @@
       </h{{ level }}>
       {% if source %}<p class="dh-journal">{{ source }}</p>{% endif %}
       {% if item.tag %}<p class="dh-category">{{ item.tag }}</p>{% endif %}
+      {% if item.authorship or item.award %}<p class="dh-award">{{ [item.authorship, item.award] | select | join(' · ') }}</p>{% endif %}
       {% if item.part %}
         <p class="dh-desc">My part: {{ item.part }}</p>
       {% elif item.text %}
         <p class="dh-desc">{{ item.text }}</p>
       {% endif %}
-      {% if item.award %}<p class="dh-award">{{ item.award }}</p>{% endif %}
     </div>
   </article>
 {% endmacro %}
