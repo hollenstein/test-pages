@@ -20,8 +20,8 @@ profiles:
 # One row per category, using the same names as the groups in work.md
 work:
   - { year: "Since 2022", tag: "Facility practice", title: "Self-documenting by design", text: "Redesigned how our facility analyzes and reports proteomics data, from shared standards to the libraries behind them.", url: "https://github.com/maxperutzlabs-ms/self-documenting-workflows" }
-  - { year: "2026", tag: "Methods", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and 60 to 100 SPD methods, from peak behavior and load response to a realistic benchmark on the Astral.", url: "" }
-  - { year: "2026", tag: "Instruments", title: "timsTOF titration", text: "Found a non-linear intensity response across sample loads, especially in MS1.", url: "" }
+  - { year: "2026", tag: "Methods", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and methods for 60 to 100 samples per day, from peak behavior and load response to a realistic benchmark on the Astral.", url: "" }
+  - { year: "2026", tag: "Instruments", title: "Non-linear intensity response on the timsTOF", text: "Found in a titration that signal does not scale linearly with sample load, especially in MS1.", url: "" }
   - { year: "2021", tag: "Biology through proteomics", title: "A phosphatase-driven stress response", text: "Cells usually respond to stress by switching kinases on. We found a response in yeast that does the opposite: it switches a phosphatase off, and phosphorylation rises as a result.", url: "https://doi.org/10.15252/embr.202152476" }
 publications:
   - { year: "2024", title: "Decoding the function of Atg13 phosphorylation reveals a role of Atg11 in bulk autophagy initiation", journal: "EMBO Reports", authorship: "Co-corresponding author", part: "Co-supervised the PhD student in her final two years and set the direction that led to this paper.", url: "https://doi.org/10.1038/s44319-023-00055-9" }

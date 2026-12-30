@@ -14,11 +14,11 @@ groups:
       - { year: "2022", title: "xlsxreport", text: "Python library for template-driven, formatted Excel reports from data tables, used for our facility's deliverables to researchers. Available on PyPI.", url: "https://github.com/hollenstein/xlsxreport" }
   - label: Methods
     items:
-      - { year: "2026", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and 60, 80 and 100 SPD methods: peak width, overloading and intensity response in titrations, data points per peak on the Astral, and a realistic benchmark.", url: "" }
+      - { year: "2026", title: "High-throughput proteomics", text: "Co-led an evaluation of columns and methods for 60, 80 and 100 samples per day: peak width, overloading and intensity response in titrations, data points per peak on the Astral, and a realistic benchmark.", url: "" }
       - { year: "2023", title: "Reducing ligand co-digestion in AP-MS", text: "Co-developed a simple acetylation and two-step digestion protocol, recognized with the APMA Society Medal in 2024.", url: "https://doi.org/10.1021/acs.jproteome.3c00424" }
   - label: Instruments
     items:
-      - { year: "2026", title: "timsTOF titration", text: "Found a non-linear intensity response across sample loads, especially in MS1.", url: "" }
+      - { year: "2026", title: "Non-linear intensity response on the timsTOF", text: "Found in a titration that signal does not scale linearly with sample load, especially in MS1.", url: "" }
       - { year: "2025", title: "MS1 shifts on the Astral", text: "Helped characterize occasional massive shifts in MS1 scans on our instrument and reported them to Thermo.", url: "" }
       - { year: "2024", title: "FAIMS compensation voltage stability", text: "Found that FAIMS compensation voltage is not calibrated, and analyzed its stability over time and across units.", url: "" }
       - { year: "2023", title: "FAIMS mass shift on the Exploris", text: "Helped characterize a sudden mass shift in part of the precursors and reported it to Thermo, who fixed it.", url: "" }
